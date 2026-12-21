@@ -1,0 +1,6 @@
+# Only the privacy and support pages are published for now (the user, 21 Dec 2026).
+# play/ (web game builds) and .well-known/ go public later, when app links are set up.
+play/
+.well-known/
+.DS_Store
+.claude/
