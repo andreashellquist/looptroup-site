@@ -1,4 +1,4 @@
-# play/handful/ (Handful's web build, where invite links open without the app) published 21 Dec 2026 at the user's request.
+# play/wobblehands/ (Wobblehands's web build, where invite links open without the app) published 21 Dec 2026 (as handful, renamed 23 Dec) at the user's request.
 # .well-known/ stays unpublished until app links are set up (it still holds placeholders).
 .well-known/
 .DS_Store
